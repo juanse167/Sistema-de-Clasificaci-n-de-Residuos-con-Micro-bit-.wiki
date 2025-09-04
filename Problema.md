@@ -1,4 +1,4 @@
-<img width="643" height="203" alt="imaguen1" src="https://github.com/user-attachments/assets/c8128cd7-96e8-4ec6-9512-c5b1741a65a6" />La Institución Educativa República de Uruguay enfrenta actualmente las siguientes dificultades:
+ />La Institución Educativa República de Uruguay enfrenta actualmente las siguientes dificultades:
 Acumulación en puntos críticos:
 Zonas de la sede escolar donde se deposita basura sin separación, ocasionando malos olores y proliferación de vectores.
 Falta de un sistema de monitoreo que alerte a tiempo sobre desbordes o contenedores llenos.
