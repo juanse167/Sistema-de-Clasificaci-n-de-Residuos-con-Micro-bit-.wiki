@@ -19,5 +19,6 @@ Contaminación del suelo y aguas pluviales.
 Pérdida de oportunidades de reciclaje y economía circular.
 Débil integración de prácticas sostenibles en el currículo escolar.
 
-<img width="643" height="203" alt="imaguen1" src="https://github.com/user-attachments/assets/eceaf115-80ff-47d7-927e-39c7050589f4" />
+<img width="612" height="2813" alt="imaguen12 (1)" src="https://github.com/user-attachments/assets/a31cbe2e-15f0-41d4-b861-10e430c99851" />
+
 
